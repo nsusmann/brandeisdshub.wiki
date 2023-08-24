@@ -2,8 +2,7 @@ The Brandeis DS Hub provides publicly-available tutorials to learn a wide range 
 
 Datasets:
 
-<a id="raw-url" href="DSH_Tutorial_Spreadsheet_Demo.xlsx">Spreadsheet Organization for Social Sciences/Humanities Dataset</a>
-
-* [Spreadsheet Organization for Social Sciences and Humanities Datasets](DSH_Tutorial_Spreadsheet_Demo.xlsx)
-
-* [Spreadsheet Organization for Social Sciences and Humanities Datasets](DSH_Tutorial_Spreadsheet_Demo.xlsx)
+[Spreadsheet Organization for Social Sciences and Humanities Datasets](https://github.com/nsusmann/brandeisdshub/files/12431254/DSH_Tutorial_Spreadsheet_Demo.xlsx)
+[tweets_cc_text.xlsx](https://github.com/nsusmann/brandeisdshub/files/12431255/tweets_cc_text.xlsx)
+[DSH_Tutorial_PickGraph_Archaeology_Demo.xlsx](https://github.com/nsusmann/brandeisdshub/files/12431257/DSH_Tutorial_PickGraph_Archaeology_Demo.xlsx)
+[DSH_Tutorial_PivotTable_Archaeology_Demo.xlsx](https://github.com/nsusmann/brandeisdshub/files/12431259/DSH_Tutorial_PivotTable_Archaeology_Demo.xlsx)
